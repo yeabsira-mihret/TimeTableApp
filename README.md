@@ -1,94 +1,97 @@
+<div align="center">
+
 # TimetableApp
 
-**A smarter way to create, organize, and manage academic timetables.**
+### Academic timetable management for Windows
 
-[Official Website](https://timetableapp.pro.et) · [Download Latest Release](https://github.com/yeabsira-mihret/TimeTableApp/releases/latest)
+**The official download and release repository for TimetableApp.**
+
+[Official Website](https://timetableapp.pro.et) · [Download Latest Release](https://github.com/yeabsira-mihret/TimeTableApp/releases/latest) · [Report a Problem](https://github.com/yeabsira-mihret/TimeTableApp/issues/new/choose)
+
+![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)
+![Architecture](https://img.shields.io/badge/architecture-x64-informational)
+![Release](https://img.shields.io/github/v/release/yeabsira-mihret/TimeTableApp?display_name=tag)
+![Downloads](https://img.shields.io/github/downloads/yeabsira-mihret/TimeTableApp/total)
+
+</div>
 
 ---
 
-## About TimetableApp
+## Overview
 
-TimetableApp is a desktop application designed to make academic timetable management easier and more organized.
+TimetableApp is a Windows desktop application for academic timetable management.
 
-Built to help simplify timetable creation and management, TimetableApp provides a dedicated solution for organizing academic schedules.
+This public repository is the official distribution point for downloadable TimetableApp releases. It provides the installer and portable package when available. Application source code is not maintained in this repository.
 
-Visit our official website for product information, features, and licensing details.
-
-**Official Website:** https://timetableapp.pro.et
+For product information, edition details, and announcements, visit the [official website](https://timetableapp.pro.et).
 
 ## Download
 
-Get the latest version of TimetableApp for Windows.
+**[Go to the latest release →](https://github.com/yeabsira-mihret/TimeTableApp/releases/latest)**
 
-| Package | Description |
+Choose the package you need from the release's **Assets** section:
+
+| Package | Intended use |
 |---|---|
-| Windows Installer | Standard installation package |
-| Portable Edition | ZIP package for portable use |
+| Windows setup installer (`.exe`) | Standard installation |
+| Portable archive (`.zip`) | Portable package; see any included instructions |
 
-**[DOWNLOAD TIMETABLEAPP – LATEST RELEASE](https://github.com/yeabsira-mihret/TimeTableApp/releases/latest)**
+Only download releases from this official repository.
 
-### System Requirements
+## System requirements
 
-- Operating System: Windows 10 / Windows 11
-- Architecture: 64-bit (x64)
+- Windows 10 or Windows 11
+- 64-bit (x64) Windows
 
-## Latest Release
+Any additional requirements will be listed on the relevant release page or official website.
 
-**Version:** v1.0.0
+## Installation
 
-- Initial public release.
-- Windows 10/11 support.
-- Installer package.
-- Portable package.
+### Installer
 
-[View Release Notes](https://github.com/yeabsira-mihret/TimeTableApp/releases/tag/v1.0.0)
+1. Open the [latest release](https://github.com/yeabsira-mihret/TimeTableApp/releases/latest).
+2. Under **Assets**, download the Windows installer (`.exe`).
+3. Open the downloaded file and follow the installer's on-screen instructions.
+4. If Windows displays a security or publisher warning, verify that you downloaded the installer from this official repository and that the release is expected before proceeding.
+
+### Portable package
+
+1. Open the [latest release](https://github.com/yeabsira-mihret/TimeTableApp/releases/latest).
+2. Under **Assets**, download the portable `.zip` package.
+3. Extract the archive to a folder you control.
+4. Follow any included instructions in the extracted package.
 
 ## Editions
 
-TimetableApp offers different editions to suit different users.
+TimetableApp is presented in Community and Pro editions. Availability, features, and licensing terms may change. Consult the [official website](https://timetableapp.pro.et) for current edition information.
 
-- **Community Edition:** Free edition.
-- **Pro Edition:** Additional premium functionality.
+## Releases and updates
 
-For edition details and licensing information, visit the official website.
+New versions are published on the [GitHub Releases page](https://github.com/yeabsira-mihret/TimeTableApp/releases).
 
-## Screenshots
+- [Latest release](https://github.com/yeabsira-mihret/TimeTableApp/releases/latest)
+- [All releases](https://github.com/yeabsira-mihret/TimeTableApp/releases)
+- [Version 1.0.0](https://github.com/yeabsira-mihret/TimeTableApp/releases/tag/v1.0.0)
 
-Visit the official website to explore TimetableApp and see its interface.
+The repository's release assets are the intended application downloads. GitHub may also display automatically generated source-code archives for the repository; those archives contain repository files, not the compiled TimetableApp installer.
 
-[https://timetableapp.pro.et](https://timetableapp.pro.et)
+## Support
 
-## Updates
+For product information and support, visit [timetableapp.pro.et](https://timetableapp.pro.et). To report a reproducible problem with the distributed application, use the [bug report form](https://github.com/yeabsira-mihret/TimeTableApp/issues/new?template=bug_report.yml).
 
-New versions and software updates are published through GitHub Releases.
+Please do not include passwords, license keys, personal student information, or other sensitive data in public issues.
 
-To get the latest version, visit:
+## Security
 
-https://github.com/yeabsira-mihret/TimeTableApp/releases/latest
+Please read [SECURITY.md](SECURITY.md) before reporting a security concern.
 
-## Support & Contact
+## Repository scope
 
-For product information, support, and licensing inquiries:
+This repository is for official binary distribution and user-facing documentation. It does not contain the application's source code. No permission to modify, redistribute, reverse engineer, or commercially use the application is granted by downloading it; refer to the terms supplied by the publisher and the official website.
 
-- **Website:** https://timetableapp.pro.et
-- **GitHub:** https://github.com/yeabsira-mihret
+<div align="center">
 
----
+**TimetableApp**  
+[timetableapp.pro.et](https://timetableapp.pro.et)
 
-## Distribution Notice
-
-This repository is intended for distributing official TimetableApp release binaries.
-
-The application source code is not included in this repository.
-
-All rights reserved by the TimetableApp developer. Software usage and redistribution are subject to the applicable software terms.
-
----
-
-<p align="center">
-  **TimetableApp**
-  <br>
-  Making academic scheduling simpler.
-  <br>
-  https://timetableapp.pro.et
-</p>
+</div>
